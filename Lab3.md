@@ -52,6 +52,9 @@ When learning rate = 1.0
 When learning rate = 5.0
 ![](https://github.com/sreenagasayana/Deep-Learning/blob/master/Lab3/Documentation/Lab3Screenshots/lr_5.0.png)
 
+Graph in tensor board:
+![](https://github.com/sreenagasayana/Deep-Learning/blob/master/Lab3/Documentation/Lab3Screenshots/lr_tensorboard_3_adam.PNG)
+
 **Requirement2**
 
 Implementation of Word embeddings with a new data set which was not used in the class before hence we have used the below data set:
@@ -107,6 +110,9 @@ num_steps= 10000
 Plot:
 
 ![](https://github.com/sreenagasayana/Deep-Learning/blob/master/Lab3/Documentation/Lab3Screenshots/Adamoptimizer_3.png)
+
+Graph in tensorboard:
+![](https://github.com/sreenagasayana/Deep-Learning/blob/master/Lab3/Documentation/Lab3Screenshots/tensorboard_adam.PNG)
 
 **Responsibilities**
 
