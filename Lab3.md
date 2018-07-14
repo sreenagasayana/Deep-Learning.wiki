@@ -110,8 +110,8 @@ Plot:
 
 **Responsibilities**
 
-**Please find the Wiki link of Team member2:**
-
+Team member1 : 50% of the contribution
+Team member2 : 50% of the contribution
 
 **References:**
 https://umkc.app.box.com/s/p5icijxg6hv7cbreltrws2qd997haokq
