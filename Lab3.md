@@ -116,7 +116,7 @@ Graph in tensorboard:
 
 **Responsibilities**
 
-Team member1 : 50% of the contribution
+Team member1 : 50% of the contribution            
 Team member2 : 50% of the contribution
 
 **References:**
